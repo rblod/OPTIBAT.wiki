@@ -10,6 +10,6 @@ https://mycore.core-cloud.net/index.php/s/TSoc57lSsfYC3Qq
 * Edit seth_path.sh 
    * Configure the path to use if needed (default values are ok). 
    * Change the assimilation informations if needed. Default variables are dissipation and velocities, default ensemble size is 100
-* Execute set_path : ./set_path.sh 
+* Execute set_path : ./set_path.sh     
 Everything is now ready !
 
