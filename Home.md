@@ -4,13 +4,17 @@ Welcome to the OPTIBAT wiki!
 https://mycore.core-cloud.net/index.php/s/TSoc57lSsfYC3Qq
 
 # How to start
+## Requirements
+* fortran compiler
+* netcdf [https://www.unidata.ucar.edu/software/netcdf](https://www.unidata.ucar.edu/software/netcdf)
+* fftw [http://www.fftw.org](http://www.fftw.org)
+
 ## Set up your environment
 * Create a file in OPTIBAT/Config containing your compiler name, options and path for the libraries. You may start from an existing one
 * Copy or link this file as OPTIBAT/make.inc
 * Edit seth_path.sh 
    * Configure the path to use if needed (default values are ok). 
    * Change the assimilation informations if needed. Default variables are dissipation and velocities, default ensemble size is 100
-* Execute set_path : `./set_path.sh`     
    
 Everything is now ready !
 ## Compile
@@ -22,5 +26,6 @@ Everything is now ready !
 * Try wkb without assimilation `./wkb.exe`
 
 ## Try the assimilation mode
+`cd Scripts`
 
 
