@@ -21,11 +21,12 @@ Everything is now ready !
 `gmake`
 
 ## Configure and try wkb model
-* `cd WKB_MODEL` . By default all components (wkb, Enkf , tools are compiled
-* Edit the namelist and add the informations for yoyr run
+* `cd WKB_MODEL` . By default all components (wkb, Enkf, Pre) , tools are compiled
+* Edit the namelist and add the informations for your run
 * Try wkb without assimilation `./wkb.exe`
 
 ## Try the assimilation mode
 `cd Scripts`
 
 
+m_get_waves_fld : time record to read en fur pour l'analyse
