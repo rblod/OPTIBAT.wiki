@@ -27,8 +27,18 @@ Everything is now ready !
 
 ## Try the assimilation mode using WKB
 
+### Compile everything if not done
+`cd OPTIBAT`
+`gmake`
+
 ### Generate fake obs
 `cd WKB_MODEL`
+`./wkb.exe``
+The file _shoreface_out.nc_ will be genreated and used for pseudo obs.
+
+### Compile everything if not done
+`cd OPTIBAT`
+`gmake`
 
 ### Launch assimilation cycle
 `cd Scripts`
