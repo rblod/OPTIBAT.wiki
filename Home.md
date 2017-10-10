@@ -37,12 +37,12 @@ Everything is now ready !
 The file _shoreface_out.nc_ will be genrated and used for pseudo obs.
 
 ### Compile everything if not done
-`cd OPTIBAT`
-`gmake`
+* `cd OPTIBAT`
+* `gmake`
 
 ### Create initial state
-`cd Scripts`
-'create_pert_ensemble.sh`
+* `cd Scripts`
+* 'create_pert_ensemble.sh`
 It creates perturbated RUN/memXXX/shoreface_out.nc for the ensemble run 
 
 ### Launch assimilation cycle
