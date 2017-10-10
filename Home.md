@@ -46,13 +46,13 @@ The file _shoreface_out.nc_ will be genrated and used for pseudo obs.
 It creates perturbated RUN/memXXX/shoreface_out.nc for the ensemble run 
 
 ### Launch assimilation cycle
-`cd Scripts`
-`./cycle_assimilation` is the master script to cycle on several assimilation cycles. It takes as argument date_begin and date_end
-`./step_EnKF.sh` performs one step in chaining the following operations
-`./build_obs.sh` put observations at correct format
-`./Run_ensemble.sh`runs the forecast
-`./create_forecast.sh` links the forecast results to the ENKF reppository
-`./EnKF`launches the Enkf
+* `cd Scripts`
+* `./cycle_assimilation` is the master script to cycle on several assimilation cycles. It takes as argument date_begin and date_end
+* `./step_EnKF.sh` performs one step in chaining the following operations
+* `./build_obs.sh` put observations at correct format
+* `./Run_ensemble.sh`runs the forecast
+* `./create_forecast.sh` links the forecast results to the ENKF reppository
+* `./EnKF`launches the Enkf
 
 
  
