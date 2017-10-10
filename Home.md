@@ -2,6 +2,21 @@ Welcome to the OPTIBAT wiki!
 
 # Some doc here :
 https://mycore.core-cloud.net/index.php/s/TSoc57lSsfYC3Qq
+# Repositories
+* Config    : store Makefiles configuration
+
+* RUN       : run the ensemble (forecast)
+* DATA      : store the observations
+* OBS       : run processing of observations
+* ASSIM     : run Enkf
+
+* WKB_MODEL : sources for wkb direct model
+* Tools     : sources for various stuff :perturbations ...
+* Prep_Routines : sources various
+* EnKF-MPI-Waves : sources for Enkf
+
+* PREPRO : example of scripts for analytical stuff
+
 
 # How to start
 ## Requirements
@@ -35,22 +50,25 @@ Everything is now ready !
 `cd WKB_MODEL`
 `./wkb.exe`
 
-The file _shoreface_out.nc_ will be genrated and used for pseudo obs.
+The file _shoreface_out.nc_ will be generated and used for pseudo obs.
+
+### Copy the fake obs in DATA
+'./copy_obs.sh Nobs' with Nobs number of OBS in time
 
 ### Compile everything if not done
 * `cd OPTIBAT`
 * `gmake`
 
-### Create initial state
+### Create initial state 
 * `cd Scripts`
 * 'create_pert_ensemble.sh`
 
-It creates perturbated RUN/memXXX/shoreface_out.nc for the ensemble run 
+It creates perturbated RUN/memXXX/shoreface_out.nc for the ensemble run. Input for perturbation is ASSIM/pert_param.in. 
 
 ### Launch assimilation cycle
 * `cd Scripts`
-* `./cycle_assimilation` is the master script to cycle on several assimilation cycles. It takes as argument date_begin and date_end
-* `./step_EnKF.sh` performs one step in chaining the following operations
+* `./cycle_assimilation 0 N` is the master script to cycle on several assimilation cycles. It takes as argument date_begin and date_end. To start, by convention we choose date_begin (=step_model) as 0. The numbering of obs (=step_obs) is the number of the model step plus one.
+* `./step_EnKF.sh date_begin step_model step_obs` performs one step in chaining the following operations
 * `./build_obs.sh` put observations at correct format
 * `./Run_ensemble.sh`runs the forecast
 * `./create_forecast.sh` links the forecast results to the ENKF reppository
