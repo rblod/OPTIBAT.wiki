@@ -33,7 +33,8 @@ Everything is now ready !
 
 ### Generate fake obs
 `cd WKB_MODEL`
-`./wkb.exe``
+`./wkb.exe`
+
 The file _shoreface_out.nc_ will be genrated and used for pseudo obs.
 
 ### Compile everything if not done
@@ -43,6 +44,7 @@ The file _shoreface_out.nc_ will be genrated and used for pseudo obs.
 ### Create initial state
 * `cd Scripts`
 * 'create_pert_ensemble.sh`
+
 It creates perturbated RUN/memXXX/shoreface_out.nc for the ensemble run 
 
 ### Launch assimilation cycle
