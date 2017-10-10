@@ -25,7 +25,12 @@ Everything is now ready !
 * Edit the namelist and add the informations for your run
 * Try wkb without assimilation `./wkb.exe`
 
-## Try the assimilation mode
+## Try the assimilation mode using WKB
+
+### Generate fake obs
+`cd WKB_MODEL`
+
+### Launch assimilation cycle
 `cd Scripts`
 
 
