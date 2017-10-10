@@ -34,14 +34,27 @@ Everything is now ready !
 ### Generate fake obs
 `cd WKB_MODEL`
 `./wkb.exe``
-The file _shoreface_out.nc_ will be genreated and used for pseudo obs.
+The file _shoreface_out.nc_ will be genrated and used for pseudo obs.
 
 ### Compile everything if not done
 `cd OPTIBAT`
 `gmake`
 
+### Create initial state
+`cd Scripts`
+'create_pert_ensemble.sh`
+It creates perturbated RUN/memXXX/shoreface_out.nc for the ensemble run 
+
 ### Launch assimilation cycle
 `cd Scripts`
+`./cycle_assimilation` is the master script to cycle on several assimilation cycles. It takes as argument date_begin and date_end
+`./step_EnKF.sh` performs one step in chaining the following operations
+`./build_obs.sh` put observations at correct format
+`./Run_ensemble.sh`runs the forecast
+`./create_forecast.sh` links the forecast results to the ENKF reppository
+`./EnKF`launches the Enkf
 
 
-m_get_waves_fld : time record to read en fur pour l'analyse
+ 
+
+
