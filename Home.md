@@ -53,7 +53,7 @@ Everything is now ready !
 
 The file _shoreface_out.nc_ will be generated and used for pseudo obs.
 
-### Copy the fake obs in DATA
+### Copy the fake obs in SCRIPTS
 `./copy_obs.sh Nobs` with Nobs number of OBS in time
 
 ### Compile everything if not done
