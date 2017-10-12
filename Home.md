@@ -55,6 +55,7 @@ The file _shoreface_out.nc_ will be generated and used for pseudo obs.
 
 ### Copy the fake obs into DATA
 Find the script 'copy_obs.sh' under the directory "/trunk/scripts/"
+
 `./copy_obs.sh Nobs` with Nobs number of OBS in time
 
 ### Compile everything if not done
